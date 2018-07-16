@@ -1,5 +1,5 @@
 
-What information do we access?
+# What information do we access?
 
 We access information from your Windows installation registry and firmware when you launch our product or navigate to alternate Windows installations.
 ## What do we use your information for?
